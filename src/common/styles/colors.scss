@@ -1,0 +1,26 @@
+$color-light: #ffffff;
+
+$color-primary-300: #ffb300;
+$color-primary-400: #ffa726;
+$color-primary-500: #fb8c00;
+
+$color-secondary-300: #4caf50;
+
+$color-gray-400: #bdbdbd;
+
+$color-dark-500-text: #424242;
+$color-dark-600: #212121;
+
+$gradient-primary-300-400: linear-gradient(90deg, $color-primary-300 0%, $color-primary-400 100%);
+
+:root {
+  --color-light: #{$color-light};
+  --color-primary-300: #{$color-primary-300};
+  --color-primary-400: #{$color-primary-400};
+  --color-primary-500: #{$color-primary-500};
+  --color-secondary-300: #{$color-secondary-300};
+  --color-gray-400: #{$color-gray-400};
+  --color-dark-500-text: #{$color-dark-500-text};
+  --color-dark-600: #{$color-dark-600};
+  --gradient-primary-300-400: #{$gradient-primary-300-400};
+}
