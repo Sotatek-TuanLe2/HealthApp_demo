@@ -1,0 +1,15 @@
+@use '../../styles/colors.scss' as *;
+@use '../../styles/mixins.scss' as *;
+
+.app-layout {
+  @include container();
+  display: flex;
+  flex-direction: column;
+  background: $color-light;
+}
+
+.app-content {
+  flex: 1;
+  padding: 24px;
+  background: #fff;
+}
