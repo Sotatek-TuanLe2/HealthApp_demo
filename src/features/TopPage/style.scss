@@ -1,0 +1,62 @@
+@use '../../common/styles/colors.scss' as *;
+
+.top-page-container {
+  .analysis {
+    margin-bottom: 24px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+  }
+
+  .progress-container {
+    position: relative;
+    width: 40%;
+    height: 316px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .progress-background {
+    position: absolute;
+    inset: 0;
+    background: url("../../assets/images/food.png") center/cover no-repeat;
+    z-index: 0;
+  }
+
+  .progress-ring {
+    position: relative;
+    z-index: 1;
+    transform: rotate(-90deg);
+  }
+
+  .progress-ring-bg {
+    opacity: 0.5;
+  }
+
+  .progress-ring-bar {
+    transition: stroke-dashoffset 0.5s ease;
+  }
+
+  .progress-text {
+    position: absolute;
+    z-index: 2;
+    color: #fff;
+    font-size: 22px;
+    font-weight: 500;
+    text-align: center;
+    letter-spacing: 1px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .menu {
+    display: flex;
+    justify-content: center;
+    gap: 84px;
+    margin: 0 auto;
+    width: 100%;
+  }
+}
